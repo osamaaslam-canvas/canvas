@@ -1,2 +1,2 @@
 # canvas
-Author - Osama
+Author - Osama Aslam
